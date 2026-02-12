@@ -15,7 +15,7 @@ This week delivers an end-to-end pipeline that:
   - [text_classifier.py](Deployment/text_classifier.py) — standalone text preprocessing + LSTM classifier
   - [requirements.txt](Deployment/requirements.txt) — Python dependencies
   - [saved_model/](Deployment/saved_model/) — model artifacts (`lstm_model.h5`, `tokenizer.pkl`, `label_encoder.pkl`, `model_metadata.pkl`)
-- Research_part/ — notebooks and experiments (if any)
+- Research_part
 
 ## Setup
 

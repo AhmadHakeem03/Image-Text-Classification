@@ -1,4 +1,4 @@
-# Week 2 — Image Captioning + Toxic Text Classification
+#  Image Captioning + Toxic Text Classification
 
 This week delivers an end-to-end pipeline that:
 
